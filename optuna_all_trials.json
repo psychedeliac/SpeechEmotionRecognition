@@ -1,0 +1,150 @@
+{
+  "study_summary": {
+    "total_trials": 25,
+    "best_trial": 16,
+    "best_val_accuracy": 59.58,
+    "best_params": {
+      "lr": 0.0012001629444458144,
+      "dropout_rate": 0.2,
+      "lstm_hidden_size": 64,
+      "batch_size": 16
+    },
+    "runner_up_trial": 18,
+    "runner_up_val_accuracy": 58.33,
+    "runner_up_params": {
+      "lr": 0.0007966642296369178,
+      "dropout_rate": 0.15,
+      "lstm_hidden_size": 64,
+      "batch_size": 16
+    }
+  },
+  "trials": [
+    {
+      "number": 0, "state": "COMPLETE", "best_val_acc": 41.67,
+      "params": {"lr": 0.00056, "dropout_rate": 0.6, "lstm_hidden_size": 64, "batch_size": 64},
+      "epoch_val_acc": [28.75, 32.08, 37.50, 41.67, 36.25, 35.42, 38.33, 36.67, 40.42]
+    },
+    {
+      "number": 1, "state": "COMPLETE", "best_val_acc": 52.92,
+      "params": {"lr": 0.00159, "dropout_rate": 0.45, "lstm_hidden_size": 128, "batch_size": 16},
+      "epoch_val_acc": [35.42, 36.25, 31.67, 43.75, 32.08, 46.25, 52.92, 47.50, 52.50, 51.25, 43.33, 49.17]
+    },
+    {
+      "number": 2, "state": "COMPLETE", "best_val_acc": 47.08,
+      "params": {"lr": 0.00041, "dropout_rate": 0.35, "lstm_hidden_size": 256, "batch_size": 64},
+      "epoch_val_acc": [31.25, 37.50, 31.67, 37.08, 40.83, 42.08, 42.92, 42.92, 45.00, 43.75, 47.08, 44.17, 43.33, 45.83, 45.83, 44.58]
+    },
+    {
+      "number": 3, "state": "COMPLETE", "best_val_acc": 51.25,
+      "params": {"lr": 0.00082, "dropout_rate": 0.5, "lstm_hidden_size": 256, "batch_size": 32},
+      "epoch_val_acc": [39.58, 37.92, 38.75, 42.08, 40.83, 39.17, 45.00, 35.42, 44.17, 45.42, 41.67, 48.33, 47.92, 47.50, 44.17, 49.17, 45.00, 49.17, 47.50, 51.25, 50.00, 49.58, 50.00, 49.58, 50.00]
+    },
+    {
+      "number": 4, "state": "COMPLETE", "best_val_acc": 40.42,
+      "params": {"lr": 0.00013, "dropout_rate": 0.6, "lstm_hidden_size": 64, "batch_size": 32},
+      "epoch_val_acc": [15.00, 29.17, 32.92, 32.92, 35.42, 40.42, 38.75, 37.50, 39.58, 39.58, 37.50]
+    },
+    {
+      "number": 5, "state": "PRUNED", "best_val_acc": 42.08,
+      "params": {"lr": 0.00018, "dropout_rate": 0.35, "lstm_hidden_size": 128, "batch_size": 16},
+      "epoch_val_acc": [30.42, 34.17, 39.17, 38.33, 42.08, 40.00, 39.58]
+    },
+    {
+      "number": 6, "state": "COMPLETE", "best_val_acc": 54.58,
+      "params": {"lr": 0.00124, "dropout_rate": 0.2, "lstm_hidden_size": 64, "batch_size": 64},
+      "epoch_val_acc": [31.25, 37.50, 37.50, 42.08, 47.08, 41.25, 45.00, 42.08, 47.08, 51.25, 46.67, 47.50, 50.42, 54.58, 48.33, 52.08, 51.67, 53.33, 52.92]
+    },
+    {
+      "number": 7, "state": "PRUNED", "best_val_acc": 39.17,
+      "params": {"lr": 0.00015, "dropout_rate": 0.2, "lstm_hidden_size": 256, "batch_size": 32},
+      "epoch_val_acc": [24.58, 34.58, 32.08, 32.50, 36.25, 39.17]
+    },
+    {
+      "number": 8, "state": "COMPLETE", "best_val_acc": 47.08,
+      "params": {"lr": 0.00036, "dropout_rate": 0.35, "lstm_hidden_size": 128, "batch_size": 16},
+      "epoch_val_acc": [33.33, 38.33, 42.92, 43.33, 41.25, 47.08, 45.83, 33.75, 46.67, 45.83, 45.83]
+    },
+    {
+      "number": 9, "state": "PRUNED", "best_val_acc": 38.33,
+      "params": {"lr": 0.00010, "dropout_rate": 0.5, "lstm_hidden_size": 256, "batch_size": 32},
+      "epoch_val_acc": [24.58, 30.83, 31.67, 37.92, 38.33, 37.50]
+    },
+    {
+      "number": 10, "state": "PRUNED", "best_val_acc": 43.33,
+      "params": {"lr": 0.00773, "dropout_rate": 0.1, "lstm_hidden_size": 64, "batch_size": 64},
+      "epoch_val_acc": [30.83, 39.58, 38.75, 43.33, 37.92, 30.83, 42.50]
+    },
+    {
+      "number": 11, "state": "PRUNED", "best_val_acc": 39.58,
+      "params": {"lr": 0.00246, "dropout_rate": 0.25, "lstm_hidden_size": 128, "batch_size": 16},
+      "epoch_val_acc": [36.67, 37.92, 40.83, 38.33, 39.58, 39.58]
+    },
+    {
+      "number": 12, "state": "COMPLETE", "best_val_acc": 52.50,
+      "params": {"lr": 0.00196, "dropout_rate": 0.1, "lstm_hidden_size": 128, "batch_size": 64},
+      "epoch_val_acc": [35.42, 28.33, 43.75, 42.92, 50.42, 43.33, 46.25, 42.08, 51.25, 47.92, 50.42, 52.50, 50.42, 47.50, 50.42, 51.25, 51.25]
+    },
+    {
+      "number": 13, "state": "COMPLETE", "best_val_acc": 51.67,
+      "params": {"lr": 0.00211, "dropout_rate": 0.45, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [24.58, 36.67, 42.08, 34.58, 45.42, 48.75, 44.17, 40.00, 49.58, 47.50, 43.33, 47.08, 51.25, 48.75, 51.25, 50.00, 51.67, 50.00, 49.58, 51.67, 51.25, 50.83]
+    },
+    {
+      "number": 14, "state": "PRUNED", "best_val_acc": 46.67,
+      "params": {"lr": 0.00463, "dropout_rate": 0.25, "lstm_hidden_size": 64, "batch_size": 64},
+      "epoch_val_acc": [28.75, 38.75, 32.92, 34.17, 42.92, 35.83, 46.67, 42.08, 42.08, 42.50]
+    },
+    {
+      "number": 15, "state": "COMPLETE", "best_val_acc": 54.17,
+      "params": {"lr": 0.00119, "dropout_rate": 0.45, "lstm_hidden_size": 128, "batch_size": 16},
+      "epoch_val_acc": [35.00, 28.75, 38.75, 36.67, 40.42, 45.42, 54.17, 50.83, 51.25, 47.50, 45.42, 44.17]
+    },
+    {
+      "number": 16, "state": "COMPLETE", "best_val_acc": 59.58,
+      "params": {"lr": 0.00120, "dropout_rate": 0.2, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [35.83, 35.83, 35.00, 44.17, 37.92, 44.17, 45.00, 43.33, 49.58, 50.00, 49.58, 50.42, 49.58, 48.33, 54.17, 54.17, 59.58, 53.33, 55.00, 52.08, 54.17, 52.50],
+      "note": "Peak of 59.58% at Epoch 17, then dropped significantly. High variance."
+    },
+    {
+      "number": 17, "state": "PRUNED", "best_val_acc": 42.08,
+      "params": {"lr": 0.00385, "dropout_rate": 0.2, "lstm_hidden_size": 64, "batch_size": 64},
+      "epoch_val_acc": [30.83, 30.42, 35.83, 34.58, 40.42, 42.08]
+    },
+    {
+      "number": 18, "state": "COMPLETE", "best_val_acc": 58.33,
+      "params": {"lr": 0.00080, "dropout_rate": 0.15, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [33.75, 35.83, 37.92, 33.33, 39.17, 48.75, 40.42, 48.33, 49.17, 47.08, 49.58, 50.83, 52.50, 45.83, 49.58, 53.75, 51.67, 53.75, 55.00, 50.42, 53.75, 58.33, 57.08, 57.50, 57.92, 57.50, 55.83],
+      "note": "Consistent plateau of 55-58% in final epochs. Stable generalization."
+    },
+    {
+      "number": 19, "state": "COMPLETE", "best_val_acc": 52.50,
+      "params": {"lr": 0.00073, "dropout_rate": 0.15, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [31.25, 41.25, 34.58, 42.50, 43.75, 52.50, 44.58, 40.83, 47.50, 43.33, 46.25]
+    },
+    {
+      "number": 20, "state": "PRUNED", "best_val_acc": 41.25,
+      "params": {"lr": 0.00027, "dropout_rate": 0.30, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [33.33, 37.08, 40.00, 35.42, 36.25, 41.25]
+    },
+    {
+      "number": 21, "state": "COMPLETE", "best_val_acc": 53.75,
+      "params": {"lr": 0.00097, "dropout_rate": 0.15, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [32.50, 37.50, 39.58, 45.00, 47.08, 45.42, 48.75, 45.83, 47.92, 45.42, 51.67, 47.50, 53.75, 50.83, 52.50, 53.33, 52.92, 53.75]
+    },
+    {
+      "number": 22, "state": "COMPLETE", "best_val_acc": 57.92,
+      "params": {"lr": 0.00123, "dropout_rate": 0.2, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [32.92, 39.58, 34.58, 36.25, 46.67, 46.25, 41.67, 48.33, 48.33, 49.58, 46.25, 50.42, 48.75, 51.25, 54.58, 50.83, 52.92, 52.50, 53.75, 56.67, 55.42, 57.92, 53.33, 55.83, 56.67, 56.25, 57.50]
+    },
+    {
+      "number": 23, "state": "PRUNED", "best_val_acc": 45.00,
+      "params": {"lr": 0.00058, "dropout_rate": 0.15, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [33.75, 38.33, 36.67, 41.25, 40.42, 45.00]
+    },
+    {
+      "number": 24, "state": "PRUNED", "best_val_acc": 45.00,
+      "params": {"lr": 0.00351, "dropout_rate": 0.25, "lstm_hidden_size": 64, "batch_size": 16},
+      "epoch_val_acc": [31.67, 32.92, 42.50, 42.08, 34.58, 45.00]
+    }
+  ]
+}

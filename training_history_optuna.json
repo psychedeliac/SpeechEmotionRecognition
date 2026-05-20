@@ -1,0 +1,286 @@
+{
+  "best_val_accuracy": 59.583333333333336,
+  "best_params": {
+    "lr": 0.0012001629444458144,
+    "dropout_rate": 0.2,
+    "lstm_hidden_size": 64,
+    "batch_size": 16
+  },
+  "all_trials": [
+    {
+      "number": 0,
+      "value": 41.666666666666664,
+      "params": {
+        "lr": 0.0005611516415334506,
+        "dropout_rate": 0.6,
+        "lstm_hidden_size": 64,
+        "batch_size": 64
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 1,
+      "value": 52.916666666666664,
+      "params": {
+        "lr": 0.0015930522616241021,
+        "dropout_rate": 0.45000000000000007,
+        "lstm_hidden_size": 128,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 2,
+      "value": 47.083333333333336,
+      "params": {
+        "lr": 0.0004059611610484307,
+        "dropout_rate": 0.35,
+        "lstm_hidden_size": 256,
+        "batch_size": 64
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 3,
+      "value": 51.25,
+      "params": {
+        "lr": 0.000816845589476017,
+        "dropout_rate": 0.5,
+        "lstm_hidden_size": 256,
+        "batch_size": 32
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 4,
+      "value": 40.416666666666664,
+      "params": {
+        "lr": 0.00013492834268013249,
+        "dropout_rate": 0.6,
+        "lstm_hidden_size": 64,
+        "batch_size": 32
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 5,
+      "value": 39.583333333333336,
+      "params": {
+        "lr": 0.00017541893487450815,
+        "dropout_rate": 0.35,
+        "lstm_hidden_size": 128,
+        "batch_size": 16
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 6,
+      "value": 54.583333333333336,
+      "params": {
+        "lr": 0.0012399967836846098,
+        "dropout_rate": 0.2,
+        "lstm_hidden_size": 64,
+        "batch_size": 64
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 7,
+      "value": 39.166666666666664,
+      "params": {
+        "lr": 0.00015030900645056822,
+        "dropout_rate": 0.2,
+        "lstm_hidden_size": 256,
+        "batch_size": 32
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 8,
+      "value": 47.083333333333336,
+      "params": {
+        "lr": 0.0003646439558980723,
+        "dropout_rate": 0.35,
+        "lstm_hidden_size": 128,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 9,
+      "value": 37.5,
+      "params": {
+        "lr": 0.00010257563974185662,
+        "dropout_rate": 0.5,
+        "lstm_hidden_size": 256,
+        "batch_size": 32
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 10,
+      "value": 42.5,
+      "params": {
+        "lr": 0.0077313842680905515,
+        "dropout_rate": 0.1,
+        "lstm_hidden_size": 64,
+        "batch_size": 64
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 11,
+      "value": 39.583333333333336,
+      "params": {
+        "lr": 0.002459939349860681,
+        "dropout_rate": 0.25,
+        "lstm_hidden_size": 128,
+        "batch_size": 16
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 12,
+      "value": 52.5,
+      "params": {
+        "lr": 0.001955047849025926,
+        "dropout_rate": 0.1,
+        "lstm_hidden_size": 128,
+        "batch_size": 64
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 13,
+      "value": 51.666666666666664,
+      "params": {
+        "lr": 0.0021085470075221107,
+        "dropout_rate": 0.45000000000000007,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 14,
+      "value": 42.5,
+      "params": {
+        "lr": 0.004627723099140988,
+        "dropout_rate": 0.25,
+        "lstm_hidden_size": 64,
+        "batch_size": 64
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 15,
+      "value": 54.166666666666664,
+      "params": {
+        "lr": 0.0011889978110169773,
+        "dropout_rate": 0.45000000000000007,
+        "lstm_hidden_size": 128,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 16,
+      "value": 59.583333333333336,
+      "params": {
+        "lr": 0.0012001629444458144,
+        "dropout_rate": 0.2,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 17,
+      "value": 42.083333333333336,
+      "params": {
+        "lr": 0.0038476450023125016,
+        "dropout_rate": 0.2,
+        "lstm_hidden_size": 64,
+        "batch_size": 64
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 18,
+      "value": 58.333333333333336,
+      "params": {
+        "lr": 0.0007966642296369178,
+        "dropout_rate": 0.15000000000000002,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 19,
+      "value": 52.5,
+      "params": {
+        "lr": 0.0007252945028640884,
+        "dropout_rate": 0.15000000000000002,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 20,
+      "value": 41.25,
+      "params": {
+        "lr": 0.00027266348976429355,
+        "dropout_rate": 0.30000000000000004,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 21,
+      "value": 53.75,
+      "params": {
+        "lr": 0.0009747417604810698,
+        "dropout_rate": 0.15000000000000002,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 22,
+      "value": 57.916666666666664,
+      "params": {
+        "lr": 0.0012272716746569133,
+        "dropout_rate": 0.2,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.COMPLETE"
+    },
+    {
+      "number": 23,
+      "value": 45.0,
+      "params": {
+        "lr": 0.0005803129838145799,
+        "dropout_rate": 0.15000000000000002,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.PRUNED"
+    },
+    {
+      "number": 24,
+      "value": 45.0,
+      "params": {
+        "lr": 0.0035067541002277393,
+        "dropout_rate": 0.25,
+        "lstm_hidden_size": 64,
+        "batch_size": 16
+      },
+      "state": "TrialState.PRUNED"
+    }
+  ]
+}
